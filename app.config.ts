@@ -19,6 +19,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     ios: {
         supportsTablet: true,
     },
+    android: {
+    package: 'com.mar1358tin.volunteam',
+    }, 
     web: {
         favicon: './assets/favicon.png',
     },
@@ -32,9 +35,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
         ],
     ],
     extra: {
-        eas: {
-            projectId: '954f3b8e-1155-4f8f-8601-a2b3126da39e',
-        },
-        IMGBB_API_KEY: process.env.IMGBB_API_KEY,
+    eas: {
+        projectId: '87fc191f-5332-4d48-8a2b-ef237cb85e2a',
     },
+    IMGBB_API_KEY: process.env.IMGBB_API_KEY,
+},
 });
